@@ -1,7 +1,11 @@
 ﻿<Project Sdk="Microsoft.NET.Sdk">
 
-    <PropertyGroup>
-        <RootNamespace>Itmo.ObjectOrientedProgramming.Lab3</RootNamespace>
-    </PropertyGroup>
-    
+	<PropertyGroup>
+		<TargetFramework>net9.0</TargetFramework>
+		<ImplicitUsings>enable</ImplicitUsings>
+		<Nullable>enable</Nullable>
+		<NoWarn>$(NoWarn);CA5394</NoWarn>
+		<RunAnalyzers>false</RunAnalyzers>
+	</PropertyGroup>
+
 </Project>
